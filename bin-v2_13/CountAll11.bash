@@ -1,4 +1,3 @@
 #!/bin/bash
-cd $GIAI_HOME/
-mydate=`date +%Y-%m-%d-%Hh%M`
-codecount server.markhome.giai server.markhome.giai.giaimodel server.markhome.giai.giaikb server.markhome.giai.giaiycf | tee $HOME/count-v1_1-${mydate}.txt
+. $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild reset
+$GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/codecount $GIAI_HOME/server.markhome.giai/src/main/doc $GIAI_HOME/server.markhome.giai/src/main/java $GIAI_HOME/server.markhome.giai/src/main/resources $GIAI_HOME/server.markhome.server.markhome.giai/giai-core $GIAI_HOME/server.markhome.giai/giai-v1_1 $GIAI_HOME/server.markhome.giai.giaimodel $GIAI_HOME/server.markhome.giai.giaikb $GIAI_HOME/server.markhome.giai.giaiycf | /usr/bin/tee $HOME/${blddate}-server.markhome.giai-v1_1-codecount-all.txt
