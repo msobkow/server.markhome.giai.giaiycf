@@ -1,18 +1,25 @@
-server.markhome.giai/server.markhome.giai.giaycf - Guided Intelligence Architecture Implementation v1.1 Yorkton Code Fractal 2.13.42
+server.markhome.giai/server.markhome.giai.giaycf - GiAI 1.1.42 Yorkton Code Fractal 2.13.42 YCF
 
 Copyright (c) 2016-2027 Mark Stephen Sobkow (mark.sobkow@gmail.com)
 
-These files are part of the Guided Intelligence Architecture Implementation Project GiAI v1.1 Yorkton Code Fractal 2.13.42 tool used to produce
+These files are part of the Guided Intelligence Architecture Implementation Project GiAI v1.1.42 Yorkton Code Fractal 2.13.42 tool used to produce
 the data storage repositories that GiAI uses to track and manage world-state information.  The tool produces Java JDK 25 compatible source code
 with attention to the restrictions imposed by TeaVM to also produce support for JavaScript based clients.  In the future, there are plans to also
 produce source code for Rust, but only the base directory for the Rust code exists so far. Before Rust can be produced, giai-core needs to be
 migrated and cross-compiled under Rust.
 
-The core foundation library CFLib is Licensed under the GNU Library General Public License, Version 3.0 or later; all other components are
-Licensed under the GNU General Public License, Version 3.0 or later, or under a Commercial License purchased from Mark Stephen Sobkow by
-contacting him at mark.sobkow@gmail.com and negotiating terms to cover your legal requirements for your product and tool development plans,
-arrange payment using Canadian legal currency transfer facilities, and receive your customized Commercial License granting permission to extend
-and enhance the GNU GPL 3.0 or later licensed code base.
+The old 2.13 foundation library CFLib became the foundation of the GiAI Core Service interfaces and implementations; that code is licensed under
+the GNU Librery General Public License, Version 3.0 or later, or under a Commercial License purchased from Mark Stephen Sobkow by contacting him at
+mark.sobkow@gmai.com negotiating terms to cover your legal requirements for your product and tool development plans, arrange payment using Canadian legal
+currency transfer facilities, and receive your customized Commercial License granting permission to extend and enhance the GNU Library GPL 3.0 or
+later and GNU GPL 3.0 or later licensed code base.
+
+Most other GiAI code is licensed under the GNU General Public License, Version 3.0 or later, or under a Commercial License purchesed from Mark Sobkow
+as described above.
+
+The GiAISecure and GiAIInterNet Schema Definitions and their fractal and hand-written implementations are the only components that are expected to be licensed
+under the Apache 2.0 License, as they are used to form the national foundations for code used to secure the nations' systems according to national security
+considerations, and to access the InterNet according to any security restrictions required by the duly elected government of the nation in question.
 
 In the event that you purchase a Commercial Development License, your License will be terminated if your organization distributes the application
 source code externally, allows external users to access the resulting applications, or the organization is rebranded, merged, or restructured, or
@@ -38,6 +45,7 @@ they are only examples of what permissions the Commercial Licenses grant.
 You may obtain a copy of the Open Source Licenses supported at:
 
     http://gnu.org/
+	http://apache.org/
 
 Unless required by applicable law or agreed to in writing, software distributed under the Licenses is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
 either express or implied, unless required by International Law and Treaty Agreements with Canada as a Signatory as interpreted by the International Criminal Court, the Canadian

@@ -90,7 +90,8 @@ public class MSSBamCFGenReferencePopManufacturingSchema
 		}
 
 		ICFBamSchemaDefObj popSchema = MSSBamCFGenContext.popManufacturingSchema();
-		MssCFEngine.popContext();
+		MssCFGenContext subContext = genContext.buildRefContext( null, popSchema);
+		MssCFEngine.pushContext(subContext);
 
 		return( popSchema );
 	}
