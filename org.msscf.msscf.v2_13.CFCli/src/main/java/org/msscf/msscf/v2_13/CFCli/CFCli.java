@@ -208,7 +208,7 @@ public class CFCli {
 
 	public final static String LogFileName = "ManufactureProject.log";
 	public final static String ProductName = "Yorkton Code Fractal 2.13";
-	public final static String ProductWithVersion = "Yorkton Code Fractal 2.13.42-alpha21-202612030100";
+	public final static String ProductWithVersion = "Yorkton Code Fractal 2.13.42-alpha22-202612070000";
 	private static MSSBamCFPrefs _UserPrefs = null;
 	private static String parsedToolSetNames[] = null;
 	private static ICFLibMessageLog	log = new CFLibConsoleMessageLog();

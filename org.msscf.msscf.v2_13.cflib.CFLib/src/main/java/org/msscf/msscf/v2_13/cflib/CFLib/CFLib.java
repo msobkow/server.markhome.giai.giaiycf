@@ -51,7 +51,7 @@ import javax.sound.sampled.UnsupportedAudioFileException;
  */
 public class CFLib {
 	public final static String LinkName = "CFLib";
-	public final static String LinkVersion = "2.13.42-alpha21-202612030100";
+	public final static String LinkVersion = "2.13.42-alpha22-202612070000";
 
 	public final static TimeZone UTC_TIMEZONE = TimeZone.getTimeZone( "+0000" );
 
