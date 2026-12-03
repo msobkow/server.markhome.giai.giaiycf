@@ -52,7 +52,7 @@
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-license
 #
 export SAVE_MY_DIR=`pwd`
-export BUILD_STAMP="1.1.42-alpha20-202611290000"
+export BUILD_STAMP="1.1.42-alpha21-202612030000"
 export blddate="202611280000"
 
 if [ "$1" == "reset" ]
