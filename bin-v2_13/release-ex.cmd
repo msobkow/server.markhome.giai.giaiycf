@@ -5,6 +5,7 @@
 1,$s:^\(.*\)2.13.[0-9][0-9].*2026[0-9]*<\):\12.13.42-alpha22-202612070000<:g
 1,$s:^\(.*\)2.13.[0-9][0-9].*2026[0-9]*"\):\12.13.42-alpha22-202612070000":g
 1,$s:^\(.*\)alpha[0-9][0-9]\(.*\)$:\1alpha22\2:g
-1,$s:^\(.*project.build.outputTimestamp>\)[0-9]*\(</project.build.outputTimestamp.*\)$:\1202612070000\2:
+1,$s:^\(.*project.build.outputTimestamp>\)[0-9]*\(</project.build.outputTimestamp.*\)$:\12026-12-03T00\:00\:00Z\2:
+w
 q
 
