@@ -52,5 +52,5 @@
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-license
 #
 . $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild reset
-$GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/codecount $GIAI_HOME/server.markhome.giai/src/main/doc $GIAI_HOME/server.markhome.giai/src/main/java $GIAI_HOME/server.markhome.giai/src/main/resources $GIAI_HOME/server.markhome.server.markhome.giai/giai-core $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-secure $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-internet $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-busmodel $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1/gikb $GIAI_HOME/server.markhome.giai.giaimodel $GIAI_HOME/server.markhome.giai.giaikb | /usr/bin/tee $HOME/${blddate}-server.markhome.giai-v1_1-codecount-all.txt
+$GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/codecount $GIAI_HOME/server.markhome.giai/src $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-busmodel $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-gikb $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-internet $GIAI_HOME/server.markhome.giai/giai-v1_1/giai-v1_1-secure $GIAI_HOME/server.markhome.giai.giaiycf | /usr/bin/tee $HOME/${blddate}-server.markhome.giai-v1_1-codecount-all.txt
 
