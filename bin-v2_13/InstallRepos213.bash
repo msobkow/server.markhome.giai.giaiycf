@@ -51,49 +51,31 @@
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-distribution-license
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-license
 #
-if [ "$MSSCF_HOME" == "" ]; then
-	if [ ! -d /opt/msscode ]; then
-		sudo mkdir /opt/msscode
-		sudo chown $USER:$USER /opt/msscode
+export savedir=`pwd`
+if [ "$GIAI_HOME" == "" ]; then
+	if [ ! -d /opt/giai ]; then
+		sudo mkdir /opt/giai
+		sudo chown $USER:$USER /opt/giai
 	fi;
-	export MSSCF_HOME=/opt/msscode
-	export MSSCF_HOME=$MSSCF_HOME
+	export GIAI_HOME=/opt/giai
 fi
-if [ "$MSSCF_HOME" != "" ]; then
-	if [ ! -d $MSSCF_HOME/v2_13-maven ]; then
-		mkdir $MSSCF_HOME/v2_13-maven
+if [ "$GIAI_HOME" != "" ]; then
+	cd $GIAI_HOME
+	if [ ! -d server.markhome.giai.giai-core ]
+	then
+		git clone git@github.com:msobkow/server.markhome.giai.giai-core.git
 	fi
-	pushd $MSSCF_HOME/v2_13-maven
-	for arepo in \
-		bin-v2_13 \
-		cfkbase-v2_13 \
-		cfmodel-v2_13 \
-		org.msscf.msscf.v2_13 \
-		org.msscf.msscf.v2_13.cflib.CFLib \
-		org.msscf.msscf.v2_13.cflib.CFLib.DbTest \
-		org.msscf.msscf.v2_13.cflib.CFLib.JavaFX \
-		org.msscf.msscf.v2_13.cfcore \
-		org.msscf.msscf.v2_13.cfsec \
-		org.msscf.msscf.v2_13.cfsec.CFSecSaxLoader \
-		org.msscf.msscf.v2_13.cfsec.CFSecRam \
-		org.msscf.msscf.v2_13.cfsec.CFSecSaxRamLdr \
-		org.msscf.msscf.v2_13.cfint \
-		org.msscf.msscf.v2_13.cfint.CFIntSaxLoader \
-		org.msscf.msscf.v2_13.cfint.CFIntRam \
-		org.msscf.msscf.v2_13.cfint.CFIntSaxRamLdr \
-		org.msscf.msscf.v2_13.cfbam \
-		org.msscf.msscf.v2_13.cfbam.CFBamSaxLoader \
-		org.msscf.msscf.v2_13.cfbam.CFBamRam \
-		org.msscf.msscf.v2_13.cfbam.CFBamSaxRamLdr \
-		org.msscf.msscf.v2_13.cfbam.CFBamMssCF \
-		org.msscf.msscf.v2_13.cfbamcust.CFBamXmlLoader \
-		org.msscf.msscf.v2_13.cfbamcust.MSSBamCF \
-		org.msscf.msscf.v2_13.cfkbase \
-		org.msscf.msscf.v2_13.CFCli
-	do
-		if [ ! -d $arepo ]; then
-			git clone git@github.com:msobkow/${arepo}.git
-		fi
-	done
-	popd
+	if [ ! -d server.markhome.giai.giaiycf ]
+	then
+		git clone git@github.com:msobkow/server.markhome.giai.giaiycf.git
+	fi
+	if [ ! -d server.markhome.giai.giaikb ]
+	then
+		git clone git@github.com:msobkow/server.markhome.giai.giaikb.git
+	fi
+	if [ ! -d server.markhome.giai.giaimodel ]
+	then
+		git clone git@github.com:msobkow/server.markhome.giai.giaimodel.git
+	fi
 fi
+cd $savedir
