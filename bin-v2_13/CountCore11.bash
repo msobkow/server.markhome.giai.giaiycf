@@ -52,4 +52,5 @@
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-license
 #
 . $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild reset
-$GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/codecount $GIAI_HOME/server.markhome.giai.giai-core/ | /usr/bin/tee $HOME/${blddate}-server.markhome.giai-giai-core-codecount.txt
+$GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/codecount $GIAI_HOME/server.markhome.giai.giai-core/ | /usr/bin/tee $HOME/${blddate}-server.markhome.giai-v1_1-codecount-core.txt
+
