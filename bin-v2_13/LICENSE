@@ -15,7 +15,9 @@ currency transfer facilities, and receive your customized Commercial License gra
 later and GNU GPL 3.0 or later licensed code base.
 
 Most other GiAI code is licensed under the GNU General Public License, Version 3.0 or later, or under a Commercial License purchesed from Mark Sobkow
-as described above.
+as described above. All .jar files and .java source for GiAI Core including this directory of packages, executables, and supporting library jars are under
+the specific license of their registered providers. Apache components are licensed by apache.org; PostgreSQL components by postgresql.org; Java components by
+openjdk.org; and TeaVM components by TeaVM.org.
 
 The GiAISecure and GiAIInterNet Schema Definitions and their fractal and hand-written implementations are the only components that are expected to be licensed
 under the Apache 2.0 License, as they are used to form the national foundations for code used to secure the nations' systems according to national security
@@ -57,3 +59,4 @@ Sobkow for a commercial license at mark.sobkow@gmail.com.
 
 SPDX-License-Identifier: LGPL-3.0-or-later
 SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-License-Identifier: APACHE-2.0-or-later
